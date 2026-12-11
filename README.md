@@ -32,7 +32,7 @@
 
 # 💫 About Me:
 - 🎓  B.Tech CSE (Data Science & AI) @ IIIT Ranchi
-<br>- 💼 Full Stack Developer Intern <br>- 🌱 Currently exploring Next.js, System Design & Backend Development<br>-  🔭 Building production-ready full stack applications <br> - 🤝 Active Open Source Contributor<br>- ⚡ Interested in Backend Engineering, AI Applications & Scalable Systems<br>- 💡 Always curious about new technologies
+<br>- 💼 Ex-Full Stack Developer Intern @ TIL <br>- 🌱 Currently exploring Next.js, System Design & Backend Development<br>-  🔭 Building production-ready full stack applications <br> - 🤝 Active Open Source Contributor<br>- ⚡ Interested in Backend Engineering, AI Applications & Scalable Systems<br>- 💡 Always curious about new technologies
 
 
 ## 🌐 Socials
